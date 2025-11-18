@@ -1,0 +1,30 @@
+#profile_card {
+    width: 260px;
+    padding: 20px;
+    border-radius: 10px;
+    background: #f4f4f4;
+    text-align: center;
+    margin: 40px auto;
+    transition: 0.3s;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/* When active-status class is added */
+.active-status {
+    background-color: #d4ffd4; /* light green */
+    border: 2px solid green;
+}
+
+/* Style for status text */
+.status-indicator {
+    margin-top: -5px; /* moves it closer to the name */
+    font-weight: bold;
+    color: red; /* inactive color */
+}
+
+button {
+    display: block;
+    margin: 10px auto;
+    padding: 8px 12px;
+    cursor: pointer;
+}
